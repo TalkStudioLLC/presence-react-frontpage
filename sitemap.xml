@@ -97,6 +97,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://talkstudio.space/live-wall/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://talkstudio.space/company/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
